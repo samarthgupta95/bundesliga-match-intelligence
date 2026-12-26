@@ -171,4 +171,4 @@ SELECT m.league_shortcut, COUNT(*) AS matches,
 FROM backtest_prediction b JOIN fact_match m USING (match_id)
 WHERE b.model = 'elo_logit' GROUP BY 1;
 
--- Q18. EXPLAIN ANALYZE of query 14 before and after indexing: see src/explain.py and docs/performance.md
+
