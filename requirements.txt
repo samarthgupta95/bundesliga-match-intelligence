@@ -1,0 +1,6 @@
+streamlit>=1.48
+plotly
+pandas
+numpy
+scipy
+duckdb
