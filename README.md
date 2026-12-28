@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on 16 seasons (2010/11 to 2025/26) of the 1. and 2. Bundesliga: 9,792 matches from OpenLigaDB, loaded into PostgreSQL, checked against the official tables, rated with Elo, simulated with Monte Carlo and shown in a Streamlit dashboard. It asks **how strong is each team really, what is home advantage worth, and how far can these predictions be trusted?**
 
-**Live dashboard:** _add the Streamlit link here_
+**Live dashboard:** [_Click here to access the Dashboard!_](https://bundesliga-match-intelligence-insights.streamlit.app/)
 
 ---
 
